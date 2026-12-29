@@ -323,7 +323,7 @@
 }
 
 :where([data-page~='brand']) .brand-files--small {
-  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
 }
 
 :where([data-page~='brand']) .brand-files--small .brand-files__frame {
