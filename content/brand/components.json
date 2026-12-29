@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Braid",
+    "group": "Brand marks",
+    "height": 300,
+    "note": "Three threads that cross over and under, with a few knots: the literal picture of \"Woven in Douala\".\n\n- Let it leave the frame on the right, large, behind the text. It is a background, never a border or a divider.\n- On light grounds use `braid-night-river.svg` at 22 to 40% opacity; on dark grounds `braid-cream-sun.svg` at the same strength.\n- Leave the title area empty: no thread may pass behind text.\n- One braid for each piece. Do not combine it with the statue."
+  },
+  {
+    "name": "BusinessCard",
+    "group": "Starter layouts",
+    "height": 272,
+    "note": "The organiser's business card, 85 × 55 mm, two sides.\n\n- Front: river with the lockup. Back: paper with the name, role and one way to write.\n- Contact text is at least 2.2 mm high. Do not add a second logo or a QR code beside the address.\n- Add 3 mm of bleed and keep text 4 mm from the edge."
+  },
+  {
+    "name": "Button",
+    "group": "Building blocks",
+    "height": 200,
+    "note": "A link that asks for one action, always with the filled north-east arrow.\n\n- `pc-btn--sun` for the main action, one in each view. `--line` for the second. `--ink` is the pill in the site header.\n- Say what happens: \"Tell me when tickets open\", \"Voir l'édition 2026\". Not \"Click here\" or \"Learn more\".\n- Provide the label and the link; the arrow is part of the component.\n- On printed matter and images there are no buttons. Write the address instead: cm.pycon.org/2027."
+  },
+  {
+    "name": "Card",
+    "group": "Digital product",
+    "height": 226,
+    "note": "A small block for one item in a list of equals: an icon, a title, one or two lines.\n\n- `pc-card` on `surface`, `radius-card`, `card-pad`. No border and no shadow.\n- Title in Inter 18px at weight 850, text at 15px in `ink-2`.\n- Use cards for parallel facts only. A page's main message is a title on a field, not a card."
+  },
+  {
+    "name": "Clothing",
+    "group": "Starter layouts",
+    "height": 392,
+    "note": "T-shirts, hoodies and tote bags, in night, cream and river.\n\n- Night shirt: the two-ink figure, large. Cream shirt: the small badge on the chest. River shirt: the campaign line on the back.\n- The figure needs two inks, cream and sun, so it prints well by screen. The full badge has many colours: print it digitally or embroider the figure instead.\n- Drop the title shadow on fabric.\n- One design for each side. Sponsor logos go low on the back in one ink."
+  },
+  {
+    "name": "Document",
+    "group": "Starter layouts",
+    "height": 434,
+    "note": "An A4 cover and an inside page, for sponsor packs, letters and reports.\n\n- Cover on paper with one two-tone title. Inside pages on `surface` or white, so they print cheaply.\n- Headings in Inter at weight 900 without the shadow; text in Space Grotesk at 10 pt; numbers and labels in IBM Plex Mono.\n- Margins are 19 mm. Contact line at the foot of every page."
+  },
+  {
+    "name": "Facts",
+    "group": "Building blocks",
+    "height": 276,
+    "note": "Label and value rows for practical information.\n\n- Labels in `data`, values in `body` at weight 600.\n- State what is not known yet: \"To be announced\", \"À annoncer\". Never leave the row out and never guess.\n- Use it for programmes, sponsor packs, email footers and signage."
+  },
+  {
+    "name": "Fields",
+    "group": "Building blocks",
+    "height": 260,
+    "note": "The four coloured grounds that every layout is built on. Each one brings its own ink, copy and accent colour.\n\n- Classes: `pc-field` (paper) with `--river`, `--night` or `--sun`.\n- Lead with river. Paper is for reading, night for closing, sun for one loud moment.\n- On a long page or a deck, alternate river and paper. Never place two fields of the same colour together, and use sun once at most.\n- Fields are flat and meet at a straight edge or a `TornEdge`. No gradients, no rounded field corners.\n- Print always uses the Day values."
+  },
+  {
+    "name": "Figures",
+    "group": "Building blocks",
+    "height": 190,
+    "note": "Large numbers on a ruled line, for proof of size.\n\n- `pc-number` holds the figure and a short label. Make one figure `--sun`: the one you want quoted.\n- These four are the 2026 results from Yaoundé. Always say \"2026\" beside them.\n- Do not publish 2027 numbers until the team gives them to you."
+  },
+  {
+    "name": "FormField",
+    "group": "Digital product",
+    "height": 146,
+    "note": "One labelled input. The site has no form yet, so this is an addition, drawn from the same parts.\n\n- Provide a visible label above the input. A placeholder is only an example and never replaces the label.\n- 48px high, `radius`, `surface` ground, border in `ink-2`.\n- Focus: a solid 2px `river` outline, 3px away.\n- Error: border and message in `danger`. Say how to fix it, and set `aria-invalid=\"true\"`."
+  },
+  {
+    "name": "IconBadge",
+    "group": "Building blocks",
+    "height": 130,
+    "note": "A line icon on a tilted sun tile, set above a chapter heading.\n\n- Provide one icon from the `Icons` group at 28px; the tile is 56px with `radius-card`.\n- One badge for each chapter. Do not line them up as decoration.\n- The icon repeats the heading beside it; it never replaces a word."
+  },
+  {
+    "name": "IconRow",
+    "group": "Brand marks",
+    "height": 150,
+    "note": "Four small signs in a line: diamond, framed cross, step, two dots. They are the site's signature ornament.\n\n- Place one row in a corner, or directly above a title. On a large piece use up to four, one near each corner.\n- Always keep the order and the spacing. Never break the row up into separate icons.\n- One dot may be `brand-sun`. Everything else is one ink: night on light, cream on river and night.\n- Width is about a sixth of the piece. The lines stay thin; do not fill or thicken them."
+  },
+  {
+    "name": "Lockup",
+    "group": "Brand marks",
+    "height": 190,
+    "note": "The badge with the name beside it: the main signature of the event.\n\n- Set it with `pc-lockup` and one size, `--pc-size`, which is the badge width. Everything else follows from it.\n- Name in `ink` on paper and cream, `on-deep` on river and night. The badge never changes colour.\n- Keep clear space of a quarter of the badge width on every side.\n- Do not set the lockup below a 40px badge on screen or 12 mm in print: the figure closes up. Use `Mark` there.\n- Do not re-type the name in another face, stack CAMEROON on two lines, or put a sticker on top of the badge.\n- Ready-made files: `Logos/lockup-night.png`, `Logos/lockup-cream.png`."
+  },
+  {
+    "name": "LogoMisuse",
+    "group": "Brand marks",
+    "height": 206,
+    "note": "Six things that must never happen to the badge.\n\n- Do not stretch, recolour, tilt, fade or crop it, and do not add glow, bevel or shadow.\n- Do not place it on a busy photo. Put it on a flat field, or on a paper sticker over the photo.\n- Do not rebuild it with the plain Python logo, and do not add your own text inside it."
+  },
+  {
+    "name": "Mark",
+    "group": "Brand marks",
+    "height": 250,
+    "note": "The figure alone, one leg raised, holding a wire globe: the small, one-colour version of the brand.\n\n- Use it where the badge is too small or too detailed: avatars, embroidery, stamps, laser cutting, favicons, page numbers.\n- Two inks: `mark-night-river.svg` on light grounds, `mark-cream-sun.svg` on river and night.\n- One ink: `mark-night.svg` or `mark-cream.svg`.\n- Never mirror it, tilt it, outline it or change the pose. The raised right arm and the standing leg are what people recognise.\n- Credit the sculpture wherever the mark is explained: after La Nouvelle Liberté by Joseph-Francis Sumégné."
+  },
+  {
+    "name": "Menu",
+    "group": "Digital product",
+    "height": 104,
+    "note": "The site header: lockup, page links, one action.\n\n- Links are Inter 14px at weight 500 in `ink-2`. Hover turns them `river` on a faint pill.\n- The current page is `ink`, weight 600, with a short `taxi` stroke under it. Mark it with `aria-current=\"page\"` too.\n- Keep five links and one `pc-btn--ink`. Under 960px they move into a full-screen menu behind a 44px button.\n- The header also holds the EN / FR switch and the day / night switch."
+  },
+  {
+    "name": "NameBadge",
+    "group": "Starter layouts",
+    "height": 400,
+    "note": "The badge people wear, A6 portrait, one field colour for each role.\n\n- River attendee, sun speaker, night organiser, paper volunteer. The role is written on the sticker too, so nobody relies on colour alone.\n- First name at reading distance: at least 14 mm tall. The organisation is small.\n- Bottom right shows the languages the person speaks: EN, FR or both.\n- Print both sides the same, because badges turn round. Leave the top 15 mm free for the lanyard slot.\n- The role colours are a proposal. Agree them with the organisers before printing."
+  },
+  {
+    "name": "PhotoPrint",
+    "group": "Building blocks",
+    "height": 400,
+    "note": "A photo as a paper print, pinned at a slight angle.\n\n- `pc-print` in 4:3 with an 8px paper border; add `--even` to every second print so they lean opposite ways.\n- Show people doing things: hands up, laptops open, laughing. No stock photos and no empty rooms.\n- 2026 photos carry a yellow \"PyCon & UbuCon Cameroon 2026\" strap at the bottom. Keep it when you talk about 2026; crop it out when the piece announces 2027.\n- Caption with a `word` title in the accent colour. Credit: Photo: PyCon Cameroon 2026."
+  },
+  {
+    "name": "Poster",
+    "group": "Starter layouts",
+    "height": 670,
+    "note": "The event poster, A3 or A2 portrait, one in English and one in French.\n\n- River field, the woven statue on the left leaving the top of the page, the campaign line bottom right.\n- The reader should get three things in order: the statue, the line, then the date sticker.\n- Keep the head, the globe hand and the standing leg visible. Nothing overlaps the face.\n- Artwork size: A3 is 297 × 420 mm plus 3 mm bleed. Extend the river field and the statue into the bleed.\n- `statue-woven.webp` is 632 × 1514 px. That prints cleanly up to about 13 cm tall at 300 dpi, so ask for the original before you print a poster.\n- This is a starting layout, built from the site's hero."
+  },
+  {
+    "name": "ProfileAndBanner",
+    "group": "Starter layouts",
+    "height": 254,
+    "note": "The profile picture and the page banner for LinkedIn, X, YouTube and WhatsApp.\n\n- Profile: the badge on river, 800 × 800, with room for the round crop. Use the figure mark on night when the picture shows under 48px.\n- LinkedIn banner 1584 × 396. X header 1500 × 500. YouTube 2560 × 1440 with the text inside the middle 1546 × 423.\n- Keep the left third of the banner empty: the profile picture sits on it."
+  },
+  {
+    "name": "Signage",
+    "group": "Starter layouts",
+    "height": 330,
+    "note": "Direction signs for the venue, always in both languages.\n\n- One place on one sign: arrow, English large, French under it. Swap the order on half of the signs.\n- The arrow is the site's own `arrow-out.svg`, turned in steps of 45 degrees.\n- Letters are 25 mm high for each 10 m of reading distance.\n- River for rooms, sun for check-in and help, night for workshops, paper for food. Say the place in words every time.\n- Room names are examples: the venue is not chosen yet."
+  },
+  {
+    "name": "Slide",
+    "group": "Starter layouts",
+    "height": 346,
+    "note": "Two slides, 1920 × 1080: an opening slide and a sponsor wall.\n\n- Opening on river with the statue; content on paper; a closing slide on night.\n- Give each slide one title in two tones. Body text is 32px or larger.\n- Sponsor logos keep their own colours on `surface` tiles, all with the same visual weight inside one tier.\n- Get the current logo file and written approval from each 2027 sponsor. 2026 sponsors are not 2027 sponsors."
+  },
+  {
+    "name": "SocialPost",
+    "group": "Starter layouts",
+    "height": 392,
+    "note": "Three square posts, 1080 × 1080: an announcement, a call, and a memory from 2026.\n\n- One post, one message, one sticker at most in each corner area. Text no smaller than 28px at full size.\n- Announcement on river with the statue. Call on paper with the braid. Community photo on night with one print.\n- Post in English and French as two images. Do not set both languages in one image.\n- For a story (1080 × 1920) keep the same elements and leave the top and bottom 250px free of text.\n- These are starting layouts, not finished campaign art."
+  },
+  {
+    "name": "SpeakerCard",
+    "group": "Starter layouts",
+    "height": 520,
+    "note": "A portrait post for one speaker, 1080 × 1350.\n\n- Provide a 4:5 photo, the name, role and organisation, the talk title, and the format: Keynote, Talk, Workshop; or Keynote, Conférence, Atelier.\n- The figure mark holds the photo's place in this template. Remove it when the photo goes in.\n- River for keynotes, paper for talks and workshops, so a feed of cards shows the difference.\n- The name is the largest text. Long names go down in size, on one or two lines.\n- Publish a card only after the speaker has confirmed."
+  },
+  {
+    "name": "States",
+    "group": "Digital product",
+    "height": 330,
+    "note": "How a part looks and what it says when something is happening, missing or wrong.\n\n- Hover: the button lifts 2px and takes `taxi-hover`. Focus: a solid `river` outline, or `accent-on-field` on river and night.\n- Loading: keep the button's size, change the word to \"Sending…\" / \"Envoi…\", and disable it. No spinner over the page.\n- Empty: say what will be here and when. Give one next step if there is one.\n- Error: what happened, then what to do. Never blame the person, never show a code alone.\n- 404: the figure mark and a short note, as on the site."
+  },
+  {
+    "name": "StatusTag",
+    "group": "Building blocks",
+    "height": 96,
+    "note": "A small tag that says where something stands.\n\n- `pc-tag` for not yet, `--done` for finished, `--taxi` for open now.\n- The word carries the state; the dot and colour only repeat it.\n- Use it for the call for speakers, tickets, financial aid and the schedule while they are not open."
+  },
+  {
+    "name": "Sticker",
+    "group": "Building blocks",
+    "height": 250,
+    "note": "A strip of cut paper stuck on at an angle. It carries the one fact people must not miss.\n\n- `pc-sticker` is paper, `--sun` is yellow. `--edition`, `--date` and `--year` are the three set pieces of the hero.\n- Capitals in Saira, two to four words. The date sticker is Inter Black.\n- Use the `tilt` tokens; do not invent angles. Square corners, `shadow-sticker`, nothing softer.\n- Two or three on a poster, one on a social post. Never cover the badge, a face or the statue's head.\n- French: \"2e édition\", \"26–28 août\"."
+  },
+  {
+    "name": "Ticket",
+    "group": "Building blocks",
+    "height": 216,
+    "note": "The three finished tickets: early bird on river, normal rate on sun, on site on paper.\n\n- Use the artwork as it is. Each rate keeps its own field colour everywhere it appears, on lists and signs too.\n- The QR code is part of the picture. Replace it with the real code for each buyer before tickets are issued.\n- Never print a price: 2027 prices are not announced."
+  },
+  {
+    "name": "Title",
+    "group": "Building blocks",
+    "height": 470,
+    "note": "A title in two tones: a smaller first line in the field's ink, a larger second line in its accent.\n\n- Markup: `pc-title` holding a `lead` line and a `main` line. Set `--pc-size` between 48px and 96px.\n- The field picks the colours: ink then `river` on paper and sun, cream then `brand-sun` on river and night.\n- Sentence case, two to five words, a full stop when it is a sentence. The second line carries the point.\n- French runs longer. Lower `--pc-size` until the longest word fits; never hyphenate or squeeze it.\n- Keep `title-shadow`. It is the one effect type is allowed."
+  },
+  {
+    "name": "TornEdge",
+    "group": "Building blocks",
+    "height": 150,
+    "note": "A rough paper edge, used on the top and bottom of a sun strip.\n\n- `torn-edge-top-*` sits directly above the strip, `torn-edge-bottom-*` directly below it. The file is 1440 by 12; repeat it sideways, do not stretch it taller.\n- One torn strip for each piece. It marks the closing call.\n- Do not tear photos, stickers or the badge."
+  }
+]

@@ -1,0 +1,332 @@
+/* Scoped to the brand guide: every rule starts with :where([data-page~='brand']). */
+
+:where([data-page~='brand']) .brand-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 26px;
+}
+
+:where([data-page~='brand']) .brand-actions__files {
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+:where([data-page~='brand']) .brand-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px 56px;
+  padding-block: clamp(48px, 7vw, 96px);
+}
+
+:where([data-page~='brand']) .brand-nav ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where([data-page~='brand']) .brand-nav a {
+  display: block;
+  padding: 7px 0;
+  color: var(--ink-2);
+  font-size: 15px;
+  text-decoration: none;
+}
+
+:where([data-page~='brand']) .brand-nav a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (min-width: 1080px) {
+  :where([data-page~='brand']) .brand-layout {
+    grid-template-columns: 184px minmax(0, 1fr);
+  }
+
+  :where([data-page~='brand']) .brand-nav ol {
+    position: sticky;
+    top: 112px;
+    display: block;
+  }
+}
+
+:where([data-page~='brand']) .brand-chapter {
+  scroll-margin-top: 96px;
+}
+
+:where([data-page~='brand']) .brand-chapter + .brand-chapter {
+  margin-top: clamp(80px, 10vw, 136px);
+}
+
+:where([data-page~='brand']) .brand-chapter h2 {
+  margin: 0 0 28px;
+  color: var(--ink);
+  font: 900 clamp(36px, 5vw, 60px) / 1 var(--font-inter);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+:where([data-page~='brand']) .brand-chapter h3 {
+  margin: 48px 0 14px;
+  color: var(--ink);
+  font: 800 26px / 1.15 var(--font-inter);
+  letter-spacing: -0.03em;
+}
+
+:where([data-page~='brand']) .brand-chapter h4 {
+  margin: 32px 0 12px;
+  color: var(--ink);
+  font: 700 18px / 1.25 var(--font-inter);
+  letter-spacing: -0.015em;
+}
+
+:where([data-page~='brand']) .brand-block {
+  margin-top: 72px;
+}
+
+:where([data-page~='brand']) .brand-hint {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+/* chapters and notes, from Markdown */
+:where([data-page~='brand']) .brand-prose :is(p, ul, ol) {
+  max-width: 68ch;
+  margin: 0 0 16px;
+}
+
+:where([data-page~='brand']) .brand-prose :is(ul, ol) {
+  padding-left: 22px;
+}
+
+:where([data-page~='brand']) .brand-prose ul {
+  list-style: disc;
+}
+
+:where([data-page~='brand']) .brand-prose ol {
+  list-style: decimal;
+}
+
+:where([data-page~='brand']) .brand-prose li {
+  margin-bottom: 7px;
+}
+
+:where([data-page~='brand']) .brand-prose code {
+  padding: 1px 6px 2px;
+  border-radius: 4px;
+  background: var(--bg-2);
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  overflow-wrap: anywhere;
+}
+
+:where([data-page~='brand']) .brand-prose code i {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.45em;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  vertical-align: -0.06em;
+}
+
+:where([data-page~='brand']) .brand-table {
+  margin: 0 0 24px;
+  overflow-x: auto;
+}
+
+:where([data-page~='brand']) .brand-table table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  font-size: 15.5px;
+}
+
+:where([data-page~='brand']) .brand-table :is(th, td) {
+  padding: 11px 20px 11px 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+
+:where([data-page~='brand']) .brand-table th {
+  border-bottom-color: var(--rule-strong);
+  font-weight: 700;
+}
+
+/* colours */
+:where([data-page~='brand']) .brand-colours {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 32px 20px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where([data-page~='brand']) .brand-chip {
+  display: flex;
+  height: 92px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+:where([data-page~='brand']) .brand-chip span {
+  flex: 1;
+}
+
+:where([data-page~='brand']) .brand-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+}
+
+:where([data-page~='brand']) .brand-copy {
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  font: 500 13.5px / 1.3 var(--font-mono);
+  text-align: left;
+  cursor: pointer;
+}
+
+:where([data-page~='brand']) .brand-copy:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:where([data-page~='brand']) .brand-colours p {
+  margin: 2px 0 0;
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* type */
+:where([data-page~='brand']) .brand-type h4 span {
+  margin-left: 8px;
+  color: var(--ink-2);
+  font-weight: 500;
+}
+
+:where([data-page~='brand']) .brand-type__row {
+  padding: 20px 0;
+  border-top: 1px solid var(--rule);
+}
+
+:where([data-page~='brand']) .brand-type__sample {
+  margin: 0 0 12px;
+  padding-bottom: 0.08em;
+  overflow: hidden;
+  color: var(--ink);
+}
+
+:where([data-page~='brand']) .brand-type__meta {
+  margin: 0 0 2px;
+  font-size: 15px;
+}
+
+/* live components */
+:where([data-page~='brand']) .brand-component + .brand-component {
+  margin-top: 56px;
+}
+
+:where([data-page~='brand']) .brand-preview {
+  margin-bottom: 18px;
+  overflow: auto hidden;
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+:where([data-page~='brand']) .brand-preview > div {
+  overflow: hidden;
+}
+
+:where([data-page~='brand']) .brand-preview iframe {
+  display: block;
+  max-width: none;
+  border: 0;
+  transform-origin: 0 0;
+}
+
+/* files */
+:where([data-page~='brand']) .brand-files {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 22px 18px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where([data-page~='brand']) .brand-files a {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+:where([data-page~='brand']) .brand-files__frame {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--brand-paper);
+  color: var(--brand-night);
+  transition: box-shadow 0.2s var(--ease);
+}
+
+:where([data-page~='brand']) .brand-files__frame.is-dark {
+  background: var(--brand-river);
+}
+
+:where([data-page~='brand']) .brand-files a:hover .brand-files__frame {
+  box-shadow: 0 0 0 2px var(--river);
+}
+
+:where([data-page~='brand']) .brand-files img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+:where([data-page~='brand']) .brand-files__pdf {
+  font: 900 26px / 1 var(--font-inter);
+  letter-spacing: -0.04em;
+}
+
+:where([data-page~='brand']) .brand-files__name {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+:where([data-page~='brand']) .brand-files a:hover .brand-files__name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:where([data-page~='brand']) .brand-files--small {
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+}
+
+:where([data-page~='brand']) .brand-files--small .brand-files__frame {
+  aspect-ratio: 1;
+  padding: 32%;
+}

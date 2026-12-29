@@ -1,0 +1,149 @@
+/* PyCon Cameroon 2027 — generated from tokens.json */
+@font-face { font-family: "Inter"; src: url("fonts/Inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Saira"; src: url("fonts/Saira.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-Italic.woff2") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bangers"; src: url("fonts/Bangers.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+:root, [data-theme="light"] {
+  --brand-river: #3a5d85;
+  --brand-paper: #fff0ce;
+  --brand-cream: #f4edda;
+  --brand-sun: #f3c857;
+  --brand-night: #19264c;
+  --brand-ink: #122e39;
+  --bg: var(--brand-cream);
+  --bg-2: var(--brand-paper);
+  --surface: #fff9e9;
+  --ink: var(--brand-night);
+  --ink-2: var(--brand-river);
+  --ink-3: #65748a;
+  --rule: rgb(25 38 76 / 0.15);
+  --rule-strong: rgb(25 38 76 / 0.38);
+  --river: var(--brand-river);
+  --river-hover: #29486d;
+  --field-river: var(--brand-river);
+  --field-paper: var(--brand-paper);
+  --field-night: var(--brand-night);
+  --field-sun: var(--brand-sun);
+  --copy-on-paper: #405b6b;
+  --copy-on-river: #d2dde2;
+  --copy-on-sun: #203d4b;
+  --on-sun: var(--brand-ink);
+  --accent-on-field: var(--brand-sun);
+  --deep: var(--brand-night);
+  --deep-2: #243765;
+  --on-deep: var(--brand-cream);
+  --on-deep-2: #bec7d1;
+  --rule-on-deep: rgb(244 237 218 / 0.18);
+  --rule-strong-on-field: rgb(244 237 218 / 0.56);
+  --taxi: var(--brand-sun);
+  --taxi-hover: #f7d578;
+  --on-taxi: var(--brand-night);
+  --forest: #075337;
+  --forest-hover: #0a6644;
+  --danger: #a32a12;
+  --sticker: #fcfcfc;
+  --mark-globe: var(--brand-river);
+  --shadow: 0 1px 0 rgb(20 46 59 / 0.04), 0 18px 40px -24px rgb(20 46 59 / 0.25);
+  --shadow-sticker: 0 8px 5px rgb(0 0 0 / 0.2);
+  --shadow-button: 0 8px 5px rgb(0 0 0 / 0.19);
+  --shadow-print: 0 26px 42px -32px rgb(18 46 57 / 0.56);
+}
+[data-theme="dark"] {
+  --brand-river: #3a5d85;
+  --brand-paper: #fff0ce;
+  --brand-cream: #f4edda;
+  --brand-sun: #f3c857;
+  --brand-night: #19264c;
+  --brand-ink: #122e39;
+  --bg: #191e2b;
+  --bg-2: #202635;
+  --surface: #293042;
+  --ink: var(--brand-cream);
+  --ink-2: #d0cabb;
+  --ink-3: #a9a497;
+  --rule: rgb(244 237 218 / 0.12);
+  --rule-strong: rgb(244 237 218 / 0.28);
+  --river: #99c2ed;
+  --river-hover: #bddbfb;
+  --field-river: #223e61;
+  --field-paper: #191e2b;
+  --field-night: #0e121d;
+  --field-sun: #242b3c;
+  --copy-on-paper: #d0cabb;
+  --copy-on-river: #d0cabb;
+  --copy-on-sun: #d0cabb;
+  --on-sun: var(--brand-cream);
+  --accent-on-field: var(--brand-sun);
+  --deep: #0e121d;
+  --deep-2: #151925;
+  --on-deep: var(--brand-cream);
+  --on-deep-2: #c3bdb0;
+  --rule-on-deep: rgb(244 237 218 / 0.12);
+  --rule-strong-on-field: rgb(244 237 218 / 0.34);
+  --taxi: var(--brand-sun);
+  --taxi-hover: #ffdc73;
+  --on-taxi: var(--brand-night);
+  --forest: #149467;
+  --forest-hover: #19ad79;
+  --danger: #ff9b80;
+  --sticker: #f4efe6;
+  --mark-globe: var(--brand-sun);
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.04), 0 24px 48px -28px rgb(0 0 0 / 0.8);
+}
+:root {
+  --gutter-min: 20px;
+  --gutter-max: 80px;
+  --section-min: 88px;
+  --section-max: 168px;
+  --measure: 1280px;
+  --stack-sm: 8px;
+  --stack-md: 14px;
+  --stack-lg: 24px;
+  --card-pad: 20px;
+  --head-gap: 72px;
+  --radius-none: 0px;
+  --radius-print: 2px;
+  --radius-field-button: 4px;
+  --radius: 7px;
+  --radius-icon: 12px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --title-shadow: 0 0.055em 0.035em rgb(0 0 0 / 0.24);
+  --hero-title-shadow: 0 0.0635em 0.032em rgb(0 0 0 / 0.73);
+  --tilt-edition: 6deg;
+  --tilt-date: -20.8374deg;
+  --tilt-sticker: -7deg;
+  --tilt-year: 5deg;
+  --tilt-print-odd: -1.5deg;
+  --tilt-print-even: 1.6deg;
+  --tilt-badge: -4deg;
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-tag: "Saira", "Arial Narrow", sans-serif;
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-edition: "Bangers", "Space Grotesk", sans-serif;
+}
+.hero-title { font-family: var(--font-inter); font-size: 108px; line-height: 0.8; font-weight: 900; letter-spacing: -0.08em; font-variation-settings: 'opsz' 32; }
+.page-title { font-family: var(--font-inter); font-size: 142px; line-height: 0.88; font-weight: 900; letter-spacing: -0.075em; font-variation-settings: 'opsz' 32; }
+.section-title { font-family: var(--font-inter); font-size: 96px; line-height: 0.92; font-weight: 900; letter-spacing: -0.035em; font-variation-settings: 'opsz' 32; }
+.h2 { font-family: var(--font-inter); font-size: 76px; line-height: 0.96; font-weight: 900; letter-spacing: -0.065em; font-variation-settings: 'opsz' 32; }
+.number { font-family: var(--font-inter); font-size: 94px; line-height: 0.98; font-weight: 900; letter-spacing: -0.04em; }
+.word { font-family: var(--font-inter); font-size: 42px; line-height: 1.03; font-weight: 850; letter-spacing: -0.035em; }
+.h3 { font-family: var(--font-inter); font-size: 30px; line-height: 1.12; font-weight: 800; letter-spacing: -0.045em; }
+.lede { font-family: var(--font-sans); font-size: 25px; line-height: 1.42; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 17px; line-height: 1.55; font-weight: 400; }
+.small { font-family: var(--font-sans); font-size: 14px; line-height: 1.4; font-weight: 400; }
+.eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 600; letter-spacing: 0.16em; }
+.lockup { font-family: var(--font-sans); font-size: 24px; line-height: 1; font-weight: 700; letter-spacing: -0.01em; }
+.year { font-family: var(--font-sans); font-size: 63px; line-height: 48px; font-weight: 500; letter-spacing: -0.045em; }
+.sticker-label { font-family: var(--font-tag); font-size: 14px; line-height: 1.1; font-weight: 600; letter-spacing: 0.045em; }
+.edition-label { font-family: var(--font-tag); font-size: 37px; line-height: 1; font-weight: 500; letter-spacing: 0.055em; }
+.statement { font-family: var(--font-serif); font-size: 32px; line-height: 1.25; font-weight: 400; font-style: italic; }
+.caption { font-family: var(--font-serif); font-size: 14.5px; line-height: 1.4; font-weight: 400; font-style: italic; }
+.data { font-family: var(--font-mono); font-size: 12.5px; line-height: 1.4; font-weight: 400; }
+.status { font-family: var(--font-mono); font-size: 11.5px; line-height: 1; font-weight: 400; letter-spacing: 0.04em; }
+.edition-2026 { font-family: var(--font-edition); font-size: 20px; line-height: 1; font-weight: 400; }

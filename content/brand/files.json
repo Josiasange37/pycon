@@ -1,0 +1,438 @@
+[
+  {
+    "name": "Logos",
+    "note": "Copy these files; never redraw them.\n\n- `lockup-night.png`: badge and name in night ink, for cream, paper and sun. Transparent.\n- `lockup-cream.png`: the same in cream ink, for river, night and calm photos. Transparent.\n- `badge.png`: the badge alone, 1204 × 1216 px, transparent, with its white outline.\n- `mark-night-river.svg`: figure in night `#19264c`, globe in river `#3a5d85`. For light grounds.\n- `mark-cream-sun.svg`: figure in cream `#f4edda`, globe in sun `#f3c857`. For river and night.\n- `mark-night.svg`, `mark-cream.svg`: one ink.\n\nThe figure is drawn after La Nouvelle Liberté by Joseph-Francis Sumégné, Deïdo roundabout, Douala.",
+    "files": [
+      {
+        "name": "badge.png",
+        "href": "/brand/logos/badge.png"
+      },
+      {
+        "name": "lockup-cream.png",
+        "href": "/brand/logos/lockup-cream.png"
+      },
+      {
+        "name": "lockup-night.png",
+        "href": "/brand/logos/lockup-night.png"
+      },
+      {
+        "name": "mark-cream-sun.svg",
+        "href": "/brand/logos/mark-cream-sun.svg"
+      },
+      {
+        "name": "mark-cream.svg",
+        "href": "/brand/logos/mark-cream.svg"
+      },
+      {
+        "name": "mark-night-river.svg",
+        "href": "/brand/logos/mark-night-river.svg"
+      },
+      {
+        "name": "mark-night.svg",
+        "href": "/brand/logos/mark-night.svg"
+      }
+    ]
+  },
+  {
+    "name": "Statue",
+    "note": "- `statue-woven.webp`: the statue in full colour, 632 × 1514 px, transparent. The main image of 2027.\n- `statue-river-ink.webp`: one blue ink with a white outline, for stickers and light grounds.\n- `badge-ghost.webp`: the badge as a flat blue silhouette, for a large faint background.\n\nAsk for the originals before any large print.",
+    "files": [
+      {
+        "name": "badge-ghost.webp",
+        "href": "/hero/ghost.webp"
+      },
+      {
+        "name": "statue-river-ink.webp",
+        "href": "/hero/statue.webp"
+      },
+      {
+        "name": "statue-woven.webp",
+        "href": "/hero/statue-woven.webp"
+      }
+    ]
+  },
+  {
+    "name": "Patterns",
+    "note": "- `braid-night-river.svg`: threads in night, knots in river, for light grounds.\n- `braid-cream-sun.svg`: threads in cream, knots in sun, for river and night.\n- `braid-river-sun.svg`: threads in river, knots in sun, for cream.\n- `icon-row-night.svg`, `icon-row-cream.svg`: the ornament row with one sun dot.\n- `torn-edge-top-*.svg`, `torn-edge-bottom-*.svg`: edges of a sun or paper strip, 1440 × 12.",
+    "files": [
+      {
+        "name": "braid-cream-sun.svg",
+        "href": "/brand/patterns/braid-cream-sun.svg"
+      },
+      {
+        "name": "braid-night-river.svg",
+        "href": "/brand/patterns/braid-night-river.svg"
+      },
+      {
+        "name": "braid-river-sun.svg",
+        "href": "/brand/patterns/braid-river-sun.svg"
+      },
+      {
+        "name": "icon-row-cream.svg",
+        "href": "/brand/patterns/icon-row-cream.svg"
+      },
+      {
+        "name": "icon-row-night.svg",
+        "href": "/brand/patterns/icon-row-night.svg"
+      },
+      {
+        "name": "torn-edge-bottom-paper.svg",
+        "href": "/brand/patterns/torn-edge-bottom-paper.svg"
+      },
+      {
+        "name": "torn-edge-bottom-sun.svg",
+        "href": "/brand/patterns/torn-edge-bottom-sun.svg"
+      },
+      {
+        "name": "torn-edge-top-paper.svg",
+        "href": "/brand/patterns/torn-edge-top-paper.svg"
+      },
+      {
+        "name": "torn-edge-top-sun.svg",
+        "href": "/brand/patterns/torn-edge-top-sun.svg"
+      }
+    ]
+  },
+  {
+    "name": "Icons",
+    "note": "Line icons on a 24px grid, stroke 1.75px, round ends. The ink is night `#19264c`; change the stroke colour to `brand-cream` on dark grounds. `arrow-out.svg` is the filled arrow of every button. Use each icon beside a word.",
+    "files": [
+      {
+        "name": "alert.svg",
+        "href": "/brand/icons/alert.svg"
+      },
+      {
+        "name": "arrow-out.svg",
+        "href": "/brand/icons/arrow-out.svg"
+      },
+      {
+        "name": "bed.svg",
+        "href": "/brand/icons/bed.svg"
+      },
+      {
+        "name": "building.svg",
+        "href": "/brand/icons/building.svg"
+      },
+      {
+        "name": "bus.svg",
+        "href": "/brand/icons/bus.svg"
+      },
+      {
+        "name": "calendar.svg",
+        "href": "/brand/icons/calendar.svg"
+      },
+      {
+        "name": "camera.svg",
+        "href": "/brand/icons/camera.svg"
+      },
+      {
+        "name": "chat.svg",
+        "href": "/brand/icons/chat.svg"
+      },
+      {
+        "name": "check.svg",
+        "href": "/brand/icons/check.svg"
+      },
+      {
+        "name": "clock.svg",
+        "href": "/brand/icons/clock.svg"
+      },
+      {
+        "name": "code.svg",
+        "href": "/brand/icons/code.svg"
+      },
+      {
+        "name": "coffee.svg",
+        "href": "/brand/icons/coffee.svg"
+      },
+      {
+        "name": "cross.svg",
+        "href": "/brand/icons/cross.svg"
+      },
+      {
+        "name": "drop.svg",
+        "href": "/brand/icons/drop.svg"
+      },
+      {
+        "name": "eye.svg",
+        "href": "/brand/icons/eye.svg"
+      },
+      {
+        "name": "flag.svg",
+        "href": "/brand/icons/flag.svg"
+      },
+      {
+        "name": "form.svg",
+        "href": "/brand/icons/form.svg"
+      },
+      {
+        "name": "gift.svg",
+        "href": "/brand/icons/gift.svg"
+      },
+      {
+        "name": "globe.svg",
+        "href": "/brand/icons/globe.svg"
+      },
+      {
+        "name": "hand.svg",
+        "href": "/brand/icons/hand.svg"
+      },
+      {
+        "name": "heart.svg",
+        "href": "/brand/icons/heart.svg"
+      },
+      {
+        "name": "laptop.svg",
+        "href": "/brand/icons/laptop.svg"
+      },
+      {
+        "name": "link.svg",
+        "href": "/brand/icons/link.svg"
+      },
+      {
+        "name": "lock.svg",
+        "href": "/brand/icons/lock.svg"
+      },
+      {
+        "name": "mail.svg",
+        "href": "/brand/icons/mail.svg"
+      },
+      {
+        "name": "medkit.svg",
+        "href": "/brand/icons/medkit.svg"
+      },
+      {
+        "name": "megaphone.svg",
+        "href": "/brand/icons/megaphone.svg"
+      },
+      {
+        "name": "mic.svg",
+        "href": "/brand/icons/mic.svg"
+      },
+      {
+        "name": "money.svg",
+        "href": "/brand/icons/money.svg"
+      },
+      {
+        "name": "passport.svg",
+        "href": "/brand/icons/passport.svg"
+      },
+      {
+        "name": "phone.svg",
+        "href": "/brand/icons/phone.svg"
+      },
+      {
+        "name": "pin.svg",
+        "href": "/brand/icons/pin.svg"
+      },
+      {
+        "name": "plane.svg",
+        "href": "/brand/icons/plane.svg"
+      },
+      {
+        "name": "question.svg",
+        "href": "/brand/icons/question.svg"
+      },
+      {
+        "name": "scale.svg",
+        "href": "/brand/icons/scale.svg"
+      },
+      {
+        "name": "shield.svg",
+        "href": "/brand/icons/shield.svg"
+      },
+      {
+        "name": "sparkle.svg",
+        "href": "/brand/icons/sparkle.svg"
+      },
+      {
+        "name": "student.svg",
+        "href": "/brand/icons/student.svg"
+      },
+      {
+        "name": "swap.svg",
+        "href": "/brand/icons/swap.svg"
+      },
+      {
+        "name": "ticket.svg",
+        "href": "/brand/icons/ticket.svg"
+      },
+      {
+        "name": "users.svg",
+        "href": "/brand/icons/users.svg"
+      }
+    ]
+  },
+  {
+    "name": "Templates",
+    "note": "The starting layouts at real size. PNG for screens, PDF for print. They have no bleed yet: add 3 mm before printing. Text such as \"Speaker name\" and \"Logo\" is a placeholder.",
+    "files": [
+      {
+        "name": "badge-attendee.pdf",
+        "href": "/brand/templates/badge-attendee.pdf"
+      },
+      {
+        "name": "badge-organiser.pdf",
+        "href": "/brand/templates/badge-organiser.pdf"
+      },
+      {
+        "name": "badge-speaker.pdf",
+        "href": "/brand/templates/badge-speaker.pdf"
+      },
+      {
+        "name": "badge-volunteer.pdf",
+        "href": "/brand/templates/badge-volunteer.pdf"
+      },
+      {
+        "name": "banner-linkedin.png",
+        "href": "/brand/templates/banner-linkedin.png"
+      },
+      {
+        "name": "business-card-back.pdf",
+        "href": "/brand/templates/business-card-back.pdf"
+      },
+      {
+        "name": "business-card-front.pdf",
+        "href": "/brand/templates/business-card-front.pdf"
+      },
+      {
+        "name": "document-cover.pdf",
+        "href": "/brand/templates/document-cover.pdf"
+      },
+      {
+        "name": "document-page.pdf",
+        "href": "/brand/templates/document-page.pdf"
+      },
+      {
+        "name": "post-announcement-en.png",
+        "href": "/brand/templates/post-announcement-en.png"
+      },
+      {
+        "name": "post-call-fr.png",
+        "href": "/brand/templates/post-call-fr.png"
+      },
+      {
+        "name": "post-community-en.png",
+        "href": "/brand/templates/post-community-en.png"
+      },
+      {
+        "name": "poster-en.pdf",
+        "href": "/brand/templates/poster-en.pdf"
+      },
+      {
+        "name": "poster-fr.pdf",
+        "href": "/brand/templates/poster-fr.pdf"
+      },
+      {
+        "name": "profile-badge.png",
+        "href": "/brand/templates/profile-badge.png"
+      },
+      {
+        "name": "profile-figure.png",
+        "href": "/brand/templates/profile-figure.png"
+      },
+      {
+        "name": "sign-check-in.pdf",
+        "href": "/brand/templates/sign-check-in.pdf"
+      },
+      {
+        "name": "sign-lunch.pdf",
+        "href": "/brand/templates/sign-lunch.pdf"
+      },
+      {
+        "name": "sign-room.pdf",
+        "href": "/brand/templates/sign-room.pdf"
+      },
+      {
+        "name": "sign-workshops.pdf",
+        "href": "/brand/templates/sign-workshops.pdf"
+      },
+      {
+        "name": "slide-opening.png",
+        "href": "/brand/templates/slide-opening.png"
+      },
+      {
+        "name": "slide-sponsors.png",
+        "href": "/brand/templates/slide-sponsors.png"
+      },
+      {
+        "name": "speaker-card-en.png",
+        "href": "/brand/templates/speaker-card-en.png"
+      },
+      {
+        "name": "speaker-card-fr.png",
+        "href": "/brand/templates/speaker-card-fr.png"
+      }
+    ]
+  },
+  {
+    "name": "Photos",
+    "note": "Pictures from PyCon Cameroon 2026 in Yaoundé. Credit: Photo: PyCon Cameroon 2026. The yellow 2026 strap is part of each file: crop it for 2027 announcements.\n\n- `cover.webp`: attendees in front of the backdrop.\n- `day1-01.webp`: the packed main hall, day 1.\n- `day1-06.webp`: raised hands during a session.\n- `day2-06.webp`: hands-on workshop around a table.\n- `day2-07.webp`: three attendees smiling.\n- `day3-01.webp`: the closing session.\n- `day3-05.webp`: the live graffiti canvas.",
+    "files": [
+      {
+        "name": "cover.webp",
+        "href": "/2026/cover.webp"
+      },
+      {
+        "name": "day1-01.webp",
+        "href": "/2026/day1-01.webp"
+      },
+      {
+        "name": "day1-06.webp",
+        "href": "/2026/day1-06.webp"
+      },
+      {
+        "name": "day2-06.webp",
+        "href": "/2026/day2-06.webp"
+      },
+      {
+        "name": "day2-07.webp",
+        "href": "/2026/day2-07.webp"
+      },
+      {
+        "name": "day3-01.webp",
+        "href": "/2026/day3-01.webp"
+      },
+      {
+        "name": "day3-05.webp",
+        "href": "/2026/day3-05.webp"
+      }
+    ]
+  },
+  {
+    "name": "Tickets",
+    "note": "Finished 2027 ticket artwork by the team, 1800 × 520 px: `early-bird.webp` on river, `normal-rate.webp` on sun, `on-site.webp` on paper. Replace the QR code for each real ticket.",
+    "files": [
+      {
+        "name": "early-bird.webp",
+        "href": "/tickets/early-bird.webp"
+      },
+      {
+        "name": "normal-rate.webp",
+        "href": "/tickets/normal-rate.webp"
+      },
+      {
+        "name": "on-site.webp",
+        "href": "/tickets/on-site.webp"
+      }
+    ]
+  },
+  {
+    "name": "UbuCon",
+    "note": "Official marks of the Ubuntu Cameroon community, used beside ours when UbuCon Cameroon is named.\n\n- `ubucon.svg`: the UbuCon mark.\n- `symbol-orange.svg`: the Ubuntu Cameroon symbol for light grounds.\n- `symbol-white.svg`: the same for dark grounds.\n\nDo not recolour them or merge them with the PyCon Cameroon badge.",
+    "files": [
+      {
+        "name": "symbol-orange.svg",
+        "href": "/ubuntu-cameroon/symbol-orange.svg"
+      },
+      {
+        "name": "symbol-white.svg",
+        "href": "/ubuntu-cameroon/symbol-white.svg"
+      },
+      {
+        "name": "ubucon.svg",
+        "href": "/ubuntu-cameroon/ubucon.svg"
+      }
+    ]
+  }
+]
