@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import { Bangers, Caveat, IBM_Plex_Mono, Inter, Newsreader, Saira, Space_Grotesk } from 'next/font/google';
+import { Bangers, IBM_Plex_Mono, Inter, Newsreader, Saira, Space_Grotesk } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import './dark-theme.css';
 import Footer from '../components/Footer';
@@ -11,7 +12,8 @@ import { T } from '../components/T';
 
 const sans = Space_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--f-sans', display: 'swap' });
 const display = Bangers({ subsets: ['latin'], weight: '400', variable: '--f-display', display: 'swap' });
-const hand = Caveat({ subsets: ['latin'], weight: ['500', '700'], variable: '--f-hand', display: 'swap' });
+// Caveat (latin), kept here: Google sometimes lists it at an address next/font cannot read, which fails the build
+const hand = localFont({ src: './fonts/caveat-latin.woff2', weight: '500 700', variable: '--f-hand', display: 'swap' });
 const serif = Newsreader({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--f-serif', display: 'swap' });
 // the 2027 "Woven in Douala" hero and bar: Inter for text and the heavy title, condensed Saira for the edition tag
 const inter = Inter({ subsets: ['latin'], axes: ['opsz'], variable: '--f-inter', display: 'swap' });
